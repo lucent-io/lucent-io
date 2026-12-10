@@ -17,5 +17,5 @@ Hi, I'm Lucent, a backend and platform engineer working with Java and Python. I'
 | Project | Selected work |
 | --- | --- |
 | **AgentScope** | [Kubernetes workspace file handling](https://github.com/agentscope-ai/agentscope/pull/4226) · [Empty-document indexing errors](https://github.com/agentscope-ai/agentscope/pull/4266) · [Retryable Elasticsearch document deletion](https://github.com/agentscope-ai/agentscope/pull/4268) |
-| **Hermes Agent** | [Preserve summary-model recovery across worker rebuilds](https://github.com/NousResearch/hermes-agent/pull/158934) |
+| **Hermes Agent** | [Preserve summary-model recovery across worker rebuilds](https://github.com/NousResearch/hermes-agent/pull/167462) (merged) · [Original contribution](https://github.com/NousResearch/hermes-agent/pull/158934) |
 | **LangGraph** | [Reproduced and reported a RemoteGraph bug for new threads](https://github.com/langchain-ai/langgraph/issues/9762) |
